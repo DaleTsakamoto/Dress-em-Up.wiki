@@ -35,12 +35,13 @@
 - Sequelize `hasMany` `Users` association
 - Sequelize `belongsToMany` `Users`
 
-## Recommendations Join Table
+## Recommendations/Ratings Join Table
 
 | **column name** | **data type** | **details**           |
 | --------------- | ------------- | --------------------- |
 | `id`            | integer       | not null, primary key |
 | `apparel`       | string(255)   | not null              |
+| `designerRating`| integer(5)    |                       |
 | `designerId`    | integer       | not null, foreign key |
 | `userId`        | integer       | not null, foreign key |
 | `createdAt`     | datetime      | not null              |
