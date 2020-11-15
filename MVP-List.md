@@ -9,4 +9,9 @@ Dress 'em Up is an app designed to connect users with a designer who can recomme
     * User can use a demo log-in to test out the site
     * User has authorization limited without log-in
 
-## 3. 
+## 3. New request
+    * User can choose a specific designer or be assigned one at random
+    * User can upload 3 images of S.O. for fashion style
+    * User can choose from a dropdown what type of items they want
+    * User can write an optional description of what they want
+    
