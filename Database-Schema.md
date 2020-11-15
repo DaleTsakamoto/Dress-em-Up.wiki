@@ -35,13 +35,31 @@
 - Sequelize `hasMany` `Users` association
 - Sequelize `belongsToMany` `Users`
 
-## Recommendations/Ratings Join Table
+## Ratings Join Table
 
 | **column name** | **data type** | **details**           |
 | --------------- | ------------- | --------------------- |
 | `id`            | integer       | not null, primary key |
-| `apparel`       | string(255)   | not null              |
 | `designerRating`| integer(5)    |                       |
+| `designerId`    | integer       | not null, foreign key |
+| `userId`        | integer       | not null, foreign key |
+| `createdAt`     | datetime      | not null              |
+| `updatedAt`     | datetime      | not null              |
+
+- `userId` references `Users` table
+- `designerId` references `Designers` table
+- Sequelize `belongsTo` `Users` association
+- Sequelize `belongsTo` `Designers` association
+
+
+## Recommendations Join Table
+
+| **column name** | **data type** | **details**           |
+| --------------- | ------------- | --------------------- |
+| `id`            | integer       | not null, primary key |
+| `photos`        | text          | not null              |
+| `description`   | text          |                       |
+| `apparelChoice` | string(255)   | not null              |
 | `designerId`    | integer       | not null, foreign key |
 | `userId`        | integer       | not null, foreign key |
 | `createdAt`     | datetime      | not null              |
