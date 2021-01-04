@@ -9,9 +9,19 @@ Dress 'em Up is an app designed to connect users with a designer who can recomme
     * User can use a demo log-in to test out the site
     * User has authorization limited without log-in
 
-## 3. New request
+## 3. Request
     * User can choose a specific designer or be assigned one at random
     * User can upload 3 images of S.O. for fashion style
     * User can choose from a dropdown what type of items they want
     * User can write an optional description of what they want
+
+## 3. Recommendation
+    * Designer can choose up to three articles of clothing to provide to the user
+    * Designer must include the name and type of clothing
+
+## 4. Rating
+    * Designer and User can rate each other using a likes-type system
+    * Ratings for Designer and User are displayed in their profile pages
+
+## Technologies:  Google API, awscli and boto3
     
