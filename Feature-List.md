@@ -29,7 +29,8 @@
       - Navigation (bottom of the screen with tabs for profile, make a request, and search for Designer.
         * Persistent
 ## 6. Stretch Goals
-   * Implement a review system where Designers get reviews from Users
-   * Google maps API to render directions and link to the app on your phone
-   * Search bar with complex design to search designers by bio keyword, gender, Name
-   * Messages between user and designer with inbox
+    * Implement a review system where Designers get reviews from Users
+    * Google maps API to render directions and link to the app on your phone
+    * Search bar with complex design to search designers by bio keyword, gender, Name
+    * Messages between user and designer with inbox
+    * Set up credit card entry and save for purchases
