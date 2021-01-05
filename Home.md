@@ -1,6 +1,6 @@
 # Dress 'em Up
 
-Welcome to the Dress-em-Up wiki! Dress 'em Up is an app designed to connect users with a designer who can recommend clothes and accessories for their loved ones for any special event whether a birthday or Christmas.
+Dress 'em Up is an app designed to connect users with a designer who can recommend clothes and accessories for their loved ones for any special event whether a birthday or Christmas.
 
 Take a look at my [MVP Feature List](https://github.com/DaleTsakamoto/Dress-em-up/wiki/MVP-List).
 
