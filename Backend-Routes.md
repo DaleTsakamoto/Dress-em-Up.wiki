@@ -24,3 +24,8 @@
     * GET /ratings/:id/ => gets a single rating by a specific id
     * POST /ratings => create a new rating
     * DELETE /ratings/:id/ => delete a single rating by its id
+
+### 5. Session
+    * GET /session => restore a user session
+    * POST /session => login as user
+    * DELETE /session => logout of user by clearing token
