@@ -1,9 +1,9 @@
 ## 1. User
-    * User can sign-up for the app
-    * User can log-in/log-out of the app
-    * User can use a demo log-in to test out the site
-    * User has authorization limited without log-in
-    * User/profile page with bio, profile picture
+  * User can sign-up for the app
+  * User can log-in/log-out of the app
+  * User can use a demo log-in to test out the site
+  * User has authorization limited without log-in
+  * User/profile page with bio, profile picture
 
 ## 2. Request
     * User can choose a specific designer or be assigned one at random
