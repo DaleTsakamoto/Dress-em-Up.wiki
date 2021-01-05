@@ -9,6 +9,7 @@ Live link: Coming soon
 - [Feature List](https://github.com/DaleTsakamoto/Dress-em-up/wiki/Feature-List).
 - [MVP's](https://github.com/DaleTsakamoto/Dress-em-up/wiki/MVP).
 - [Database Schema](https://github.com/DaleTsakamoto/Dress-em-up/wiki/Database-Schema).
+- [Backend Routes](https://github.com/DaleTsakamoto/Dress-em-up/wiki/Backend-Routes).
 
 ### Technologies Used
 - React
