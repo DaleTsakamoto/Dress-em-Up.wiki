@@ -5,18 +5,18 @@ Dress 'em Up is an app designed to connect users with a designer who can recomme
 Live link: Coming soon
 
 ### Documentation
-[MVP Feature List](https://github.com/DaleTsakamoto/Dress-em-up/wiki/MVP-List).
-[Database Schema](https://github.com/DaleTsakamoto/Dress-em-up/wiki/Database-Schema).
+- [MVP Feature List](https://github.com/DaleTsakamoto/Dress-em-up/wiki/MVP-List).
+- [Database Schema](https://github.com/DaleTsakamoto/Dress-em-up/wiki/Database-Schema).
 
 ### Technologies Used
-React
-Redux
-HTML5
-CSS3
-Socket.IO
-Material.UI
-JavaScript
-Node.js
-Express.js
-RDBMS = PostgreSQL
-ORM = Sequelize
+- React
+- Redux
+- HTML5
+- CSS3
+- JavaScript
+- Node.js
+- Express.js
+- AWS-CLI
+- Boto3
+- RDBMS = PostgreSQL
+- ORM = Sequelize
