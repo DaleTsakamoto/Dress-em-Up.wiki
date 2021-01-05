@@ -32,3 +32,4 @@
    * Implement a review system where Designers get reviews from Users
    * Google maps API to render directions and link to the app on your phone
    * Search bar with complex design to search designers by bio keyword, gender, Name
+   * Messages between user and designer with inbox
