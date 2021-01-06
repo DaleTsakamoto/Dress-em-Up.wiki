@@ -51,7 +51,7 @@
 | **column name** | **data type** | **details**           |
 | --------------- | ------------- | --------------------- |
 | `id`            | integer       | not null, primary key |
-| `imageId`       | integer       | not null, foreign key |
+| `image`         | text          | not null, foreign key |
 | `description`   | text          |                       |
 | `apparelChoice` | string(255)   | not null              |
 | `userId`        | integer       | not null, foreign key |
@@ -82,18 +82,3 @@
 - `userId` references `Users` table
 - `designerId` references `Users` table
 - Sequelize `belongsTo` `Users` association
-
-
-## Images Table
-| **column name** | **data type** | **details**           |
-| --------------- | ------------- | --------------------- |
-| `id`            | integer       | not null, primary key |
-| `requestId`     | integer       | not null, foreign key |
-| `name`          | string(255)   | not null              |
-| `imageId`       | bigint        | not null              |
-| `thumbnailId`   | bigint        |                       |
-| `createdAt`     | datetime      | not null              |
-| `updatedAt`     | datetime      | not null              |
-
-- `request` references `Requests` table
-- Sequelize `belongsTo` `Requests` association
