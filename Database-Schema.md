@@ -66,6 +66,42 @@
 - Sequelize `hasMany` `Images` association
 
 
+## Images Table
+
+| **column name** | **data type** | **details**           |
+| --------------- | ------------- | --------------------- |
+| `id`            | integer       | not null, primary key |
+| `bucket`        | string        | not null              |
+| `key`           | string        |                       |
+| `userId`        | integer       | not null, foreign key |
+| `requestId`     | integer       | not null, foreign key |
+| `createdAt`     | datetime      | not null              |
+| `updatedAt`     | datetime      | not null              |
+
+- `userId` references `Users` table
+- `requestId` references `Requests` table
+- `imageId` references `Images` table
+- Sequelize `belongsTo` `Users` association
+- Sequelize `belongsTo` `Request` association
+- Sequelize `hasOne` `Uploads` association
+
+
+## Uploads Table
+
+| **column name** | **data type** | **details**           |
+| --------------- | ------------- | --------------------- |
+| `id`            | bigint        | not null, primary key |
+| `file_name`     | string        |                       |
+| `image_id`      | UUID          |                       |
+| `thumbnail_id`  | UUID          |                       |
+| `imageModeId`   | integer       | foreign key           |
+| `requestId`     | integer       | not null, foreign key |
+| `createdAt`     | datetime      | not null              |
+| `updatedAt`     | datetime      | not null              |
+
+- `imageModeId` references `Images` table
+- Sequelize `belongsTo` `Images` association
+
 ## Recommendations Join Table
 
 | **column name** | **data type** | **details**           |
