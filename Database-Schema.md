@@ -7,25 +7,7 @@
 | `id`             | integer       | not null, primary key |
 | `username`       | string(50)    | not null              |
 | `email`          | string(50)    | not null, unique      |
-| `hashedPassword` | binary string | not null              |
-| `avatar`         | string(255)   |                       |
-| `bio`            | text          |                       |
-| `createdAt`      | datetime      | not null              |
-| `updatedAt`      | datetime      | not null              |
-
-- unique index on `username`
-- unique index on `email`
-- Sequelize `hasMany` `Recommendations` association
-- Sequelize `hasMany` `Ratings` association
-- Sequelize `hasMany` `Requests` association
-
-## Designers table (Designers)
-
-| **column name**  | **data type** | **details**           |
-| ---------------- | ------------- | --------------------- |
-| `id`             | integer       | not null, primary key |
-| `username`       | string(50)    | not null              |
-| `email`          | string(50)    | not null, unique      |
+| `userType`       | boolean       | not null              |
 | `hashedPassword` | binary string | not null              |
 | `avatar`         | string(255)   |                       |
 | `bio`            | text          |                       |
