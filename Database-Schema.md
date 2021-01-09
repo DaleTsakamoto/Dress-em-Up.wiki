@@ -1,6 +1,6 @@
 # Postgres Database Schema
 
-## Users table (User/Designer)
+## Users table (User)
 
 | **column name**  | **data type** | **details**           |
 | ---------------- | ------------- | --------------------- |
@@ -19,7 +19,6 @@
 - Sequelize `hasMany` `Recommendations` association
 - Sequelize `hasMany` `Ratings` association
 - Sequelize `hasMany` `Requests` association
-
 
 ## Ratings Join Table
 
